@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ScholarSync AI</title>
+    <title>Scholar Gnosta</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://unpkg.com/react-pdf@10.3.0/dist/Page/AnnotationLayer.css" />
@@ -72,12 +72,15 @@
     "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
     "clsx": "https://esm.sh/clsx@^2.1.1",
     "react-pdf/": "https://esm.sh/react-pdf@^10.3.0/",
-    "react-pdf": "https://esm.sh/react-pdf@^10.3.0"
+    "react-pdf": "https://esm.sh/react-pdf@^10.3.0",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
   }
 }
 </script>
 </head>
   <body class="bg-slate-100 text-slate-900 h-screen overflow-hidden">
     <div id="root" class="h-full"></div>
+    <script type="module" src="./index.tsx"></script>
   </body>
 </html>
