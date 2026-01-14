@@ -1,0 +1,7 @@
+{
+  "name": "ScholarSync AI",
+  "description": "A doctoral-level document assistant that simplifies complex academic literature using verifiable citations and context-aware explanations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
